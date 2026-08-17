@@ -1,0 +1,24 @@
+# Secrets
+.env
+*.key
+*.pem
+*.pfx
+*.p12
+secrets/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Runtime
+__pycache__/
+*.pyc
+
+# Local exports
+exports/
+logs/
+backups/
+*.pcap
+*.pcapng
