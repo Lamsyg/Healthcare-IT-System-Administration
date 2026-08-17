@@ -1,0 +1,2 @@
+Asset ID,Asset Type,Hostname,IP Address,MAC Address,Location,Owner,Criticality,Status,Last Verified
+ASSET-001,Server,server-example,192.0.2.10,00:00:00:00:00:00,Server Room,ICT,High,Active,YYYY-MM-DD

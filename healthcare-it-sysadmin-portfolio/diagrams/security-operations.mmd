@@ -1,0 +1,10 @@
+flowchart TB
+    Users[Users & Devices] --> WiFi[UniFi Wi-Fi / Switching]
+    WiFi --> Identity[AD / NPS / RADIUS]
+    WiFi --> FW[Sophos XGS]
+    FW --> Logs[Firewall / Web / App / VPN / IPS Logs]
+    Logs --> Analysis[Security & Network Analysis]
+    Analysis --> Ticket[ITSM Service Ticket]
+    Ticket --> Change[Approved Change]
+    Change --> Validation[Validation]
+    Validation --> Report[Monthly Management Report]

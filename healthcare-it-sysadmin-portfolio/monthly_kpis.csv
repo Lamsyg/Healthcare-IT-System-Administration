@@ -1,0 +1,9 @@
+KPI,Value,Status
+Firewall Health,Healthy,Good
+Internet Availability,99.9%,Good
+CPU Usage,8%,Good
+Memory Usage,48%,Good
+Disk Usage,72%,Warning
+VPN Health,Review,Good
+Backup Success,Review,Good
+Security Alerts,Review,Monitor
